@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f2f5;
+}
+
+.form-container {
+    background-color: #1939a8;
+    color: white;
+    width: 100%;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.header-section {
+    text-align: center;
+    border-bottom: 1px solid #eaeaea;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+#heading {
+    color: aqua;
+    font-size: 28px;
+}
+
+.input-contents form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="tel"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    margin-bottom: 8px;
+    outline: none;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #00c8ff;
+    box-shadow: 0 0 5px rgba(0, 200, 255, 0.5);
+}
+
+fieldset {
+    border: 1px solid #eaeaea;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+.course-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+.course-option input {
+    cursor: pointer;
+}
+
+input[type="radio"] {
+    accent-color: aqua;
+    cursor: pointer;
+}
+
+label {
+    font-weight: 500;
+    cursor: pointer;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background-color: #00a2ff;
+    color: white;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #007dcc;
+}
+
+/* 15. Smaller screens */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .form-container {
+        padding: 20px;
+        margin: 10px auto;
+    }
+
+    #heading {
+        font-size: 22px;
+    }
+}

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT REGISTRATION FORM</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <main class="form-container">
+
+        <header class="header-section">
+            <h1 id="heading">STUDENT REGISTRATION FORM</h1>
+            <p>Enter the information below and register</p>
+        </header>
+
+        <section class="input-contents">
+            <form action="{{ url_for('register') }}" method="POST">
+
+                <label for="student_id">Student ID:</label>
+                <input
+                    type="text"
+                    id="student_id"
+                    name="student_id"
+                    placeholder="e.g. STU001"
+                    minlength="4"
+                    maxlength="20"
+                    required
+                >
+
+                
+                <label for="name">Full Name:</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <fieldset>
+                    <legend>Gender:</legend>
+
+                    <input type="radio" id="male" name="gender" value="Male" required>
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+                </fieldset>
+
+                <label for="date_of_birth">Date of Birth:</label>
+                <input
+                    type="date"
+                    id="date_of_birth"
+                    name="date_of_birth"
+                    max="2026-12-14"
+                    required
+                >
+
+                
+                <fieldset>
+                    <legend>Select Course:</legend>
+
+                    <div class="course-option">
+                        <input type="radio" id="it" name="course" value="Information Technology" required>
+                        <label for="it">Information Technology</label>
+                    </div>
+
+                    <div class="course-option">
+                        <input type="radio" id="cs" name="course" value="Computer Science">
+                        <label for="cs">Computer Science</label>
+                    </div>
+
+                    <div class="course-option">
+                        <input type="radio" id="bit" name="course" value="Business Information Technology">
+                        <label for="bit">Business Information Technology</label>
+                    </div>
+
+                    <div class="course-option">
+                        <input type="radio" id="cyber" name="course" value="Cyber Security">
+                        <label for="cyber">Cyber Security</label>
+                    </div>
+
+                    <div class="course-option">
+                        <input type="radio" id="se" name="course" value="Software Engineering">
+                        <label for="se">Software Engineering</label>
+                    </div>
+
+                    <div class="course-option">
+                        <input type="radio" id="wd" name="course" value="Web Development">
+                        <label for="wd">Web Development</label>
+                    </div>
+                </fieldset>
+
+                <label for="phone">Phone Number:</label>
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="0700000000"
+                    pattern="0[17][0-9]{8}"
+                    title="Enter a valid 10-digit mobile number"
+                    required
+                >
+
+                <label for="email">Email:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="example@email.com"
+                    required
+                >
+
+                <label for="address">Address:</label>
+                <textarea
+                    id="address"
+                    name="address"
+                    placeholder="Enter your address"
+                    rows="3"
+                    required
+                ></textarea>
+
+                <button type="submit">Register</button>
+
+            </form>
+        </section>
+    </main>
+</body>
+</html>
